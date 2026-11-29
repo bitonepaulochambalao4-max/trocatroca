@@ -1,0 +1,27 @@
+
+  "name": "Troca Troca",
+  "short_name": "Troca Troca",
+  "description": "Troque sem gastar dinheiro - Mocambique",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2bdb24",
+  "theme_color": "#fff5f5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "trocatroca",
+  "lang": "pt",
+  "dir": "ltr"
+}
