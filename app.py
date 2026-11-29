@@ -46,18 +46,22 @@ if ('serviceWorker' in navigator) {
 @app.route("/manifest.json")
 def manifest():
     m = {
-      "name": "Troca Troca",
-      "short_name": "Troca Troca",
-      "description": "Troque sem gastar dinheiro - Mocambique",
-      "start_url": "/",
-      "display": "standalone",
-      "background_color": "#00a651",
-      "theme_color": "#00a651",
-      "orientation": "portrait",
-      "icons": [
-        {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-        {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
-      ]
+        "name": "Troca Troca",
+        "short_name": "Troca Troca",
+        "description": "Troque sem gastar dinheiro - Moçambique",
+        "id": "/",
+        "lang": "pt",
+        "dir": "ltr",
+        "start_url": "/",
+        "display": "standalone",
+        "background_color": "#00a651",
+        "theme_color": "#00a651",
+        "orientation": "portrait",
+        "categories": ["shopping", "lifestyle"],
+        "icons": [
+            {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+            {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+        ]
     }
     return Response(json.dumps(m), mimetype="application/json")
 
