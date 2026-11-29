@@ -63,7 +63,7 @@ def manifest():
             {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
         ]
     }
-    return Response(json.dumps(m), mimetype="application/json")
+    return Response(json.dumps(m), mimetype="application/manifest+json")
 
 @app.route("/sw.js")
 def sw():
